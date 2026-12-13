@@ -1,0 +1,26 @@
+{
+  "family": [
+    "APT",
+    "CryptXXX",
+    "CryptoLocker",
+    "CryptoLocker2015",
+    "Cryptohitman",
+    "DMALocker",
+    "EDA2",
+    "Flyper",
+    "Globe",
+    "Globev3",
+    "JigSaw",
+    "Locky",
+    "NoobCrypt",
+    "Razy",
+    "SamSam",
+    "TowerWeb",
+    "WannaCry"
+  ],
+  "prediction": [
+    "A",
+    "S",
+    "SS"
+  ]
+}

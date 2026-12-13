@@ -11,6 +11,8 @@ This project compares Decision Tree, Random Forest, XGBoost and LightGBM on the 
 
 *NS312 Information Security, BS Cyber Security, University of Central Punjab.*
 
+> **Scope:** This is an offline study, and its results hold only for this dataset file. It makes no claim of live-network deployment, zero-day detection or generalisation to future traffic.
+
 ---
 
 ## Pipeline
@@ -53,15 +55,27 @@ Every table is in [`ransomguard_work/tables/`](ransomguard_work/tables) and the 
 | `ransomguard_work/figures/` | Report figures (300 dpi PNG) |
 | `ransomguard_work/tables/` | Main and appendix tables (CSV) |
 | `ransomguard_work/results/` | Summary, frozen configs, search space, environment |
+| `ransomguard_work/splits/` | Fixed train/val/test split indices and label mappings |
 | `requirements.txt` | Python dependencies |
 
 ## How to Run
 
-1. Download the [UGRansome dataset](https://www.kaggle.com/datasets/nkongolo/ugransome-dataset) and place the CSV in the project root as `ugransome.csv`. You can also set `RG_DATA` to its path.
+1. Get the dataset. This study used a supplied UGRansome file (149,043 rows). The public [Kaggle distribution](https://www.kaggle.com/datasets/nkongolo/ugransome-dataset) has a different record count, so results will differ if you use it. Place the CSV in the project root as `ugransome.csv`, or set `RG_DATA` to its path. To confirm you have the same file, check its SHA-256:
+   ```
+   5468236e18279e0c067992707a0caedf6a4946fb2e95ed7e64a56c3034d3d0b7
+   ```
 2. Install dependencies:
    ```bash
    pip install -r requirements.txt
    ```
 3. Open the notebook and run all cells. The encryption stage asks for a passphrase, or reads it from `RANSOMGUARD_PASSPHRASE`.
 
-Checkpoints, splits and encrypted artifacts are written to `ransomguard_work/` and are not committed.
+Checkpoints and encrypted artifacts are written to `ransomguard_work/` and are not committed.
+
+## Team
+
+- Muhammad Nabeel Arshad
+- Muhammad Zain
+- Abdur Rehman
+
+**Supervisor:** Dr. Sehrish Aqeel
