@@ -1,0 +1,9 @@
+Item,Value
+Model / params,"LightGBM {""subsample"": 1.0, ""reg_lambda"": 0.0, ""num_leaves"": 15, ""min_child_samples"": 10, ""learning_rate"": 0.03, ""colsample_bytree"": 1.0}"
+"Classes oversampled to 1,500 (training rows before)","{""CryptoLocker"": 1500, ""CryptoLocker2015"": 1500, ""Globev3"": 1500, ""NoobCrypt"": 1500}"
+Synthetic rows added,4418
+Synthetic category codes all observed in training,True
+Synthetic numeric values within observed range,True
+Validation macro-F1,0.5038
+Test macro-F1,0.4974
+Test MCC,0.3757

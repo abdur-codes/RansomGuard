@@ -1,0 +1,15 @@
+Item,Value
+Rows x columns,149043 x 14
+Missing values,0
+Exact duplicate rows,0
+Rows repeating an earlier row's 13 feature values (Prediction ignored),392
+Repeat groups / rows inside them,392 / 784
+Repeat-group size distribution,"{""2"": 392}"
+Groups whose members carry different Prediction labels,392
+"Prediction accuracy ceiling, all 13 features (in-sample)",0.99737
+Minimum unavoidable errors at that ceiling,392
+Rows with negative Time (kept),139
+Time min / max / distinct,"(-10, 96, 87)"
+Repeat groups spanning more than one partition (Prediction split),190 of 392
+Unseen category codes in val/test (family | prediction),"{'val': 0, 'test': 0} | {'val': 0, 'test': 0}"
+SHA-256 of the input file,5468236e18279e0c067992707a0caedf6a4946fb2e95ed7e64a56c3034d3d0b7

@@ -1,0 +1,9 @@
+Model,Weighting,Test macro-F1,MCC,Recall A,Recall S,Recall SS
+Decision Tree,unw,0.9944,0.9914,0.994,0.9949,0.994
+Decision Tree,bal,0.9939,0.9905,0.9939,0.9932,0.995
+Random Forest,unw,0.994,0.9907,0.9934,0.9937,0.9952
+Random Forest,bal,0.9943,0.9913,0.9948,0.9915,0.9987
+XGBoost,unw,0.9945,0.9914,0.993,0.9946,0.9957
+XGBoost,bal,0.9953,0.9927,0.9959,0.9934,0.9977
+LightGBM,unw,0.9942,0.991,0.993,0.9938,0.996
+LightGBM,bal,0.995,0.9922,0.9969,0.9919,0.998

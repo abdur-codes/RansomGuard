@@ -1,0 +1,81 @@
+Task,Model,Fold,Macro-F1,MCC,Accuracy,Fit time (s)
+family,Decision Tree,1,0.4475,0.3738,0.4033,0.2797
+family,Decision Tree,2,0.4491,0.3737,0.4033,0.2691
+family,Decision Tree,3,0.4464,0.372,0.4018,0.2706
+family,Decision Tree,4,0.4472,0.3758,0.4052,0.276
+family,Decision Tree,5,0.4514,0.3729,0.4031,0.2939
+family,Decision Tree,6,0.4445,0.3732,0.4023,0.273
+family,Decision Tree,7,0.4538,0.3736,0.4027,0.3023
+family,Decision Tree,8,0.4538,0.3733,0.4028,0.2562
+family,Decision Tree,9,0.4524,0.378,0.4076,0.2596
+family,Decision Tree,10,0.4404,0.3793,0.4088,0.3066
+family,Random Forest,1,0.4601,0.3971,0.4221,0.905
+family,Random Forest,2,0.4587,0.398,0.4228,0.9214
+family,Random Forest,3,0.4526,0.3916,0.4165,0.9581
+family,Random Forest,4,0.4558,0.3945,0.4192,0.9704
+family,Random Forest,5,0.4581,0.3945,0.4194,0.9323
+family,Random Forest,6,0.4533,0.3942,0.4188,0.9256
+family,Random Forest,7,0.4636,0.3951,0.4197,0.9722
+family,Random Forest,8,0.4601,0.3943,0.4191,0.9406
+family,Random Forest,9,0.4554,0.3961,0.4214,0.9299
+family,Random Forest,10,0.45,0.3938,0.419,0.971
+family,XGBoost,1,0.4908,0.3632,0.4267,6.4569
+family,XGBoost,2,0.4839,0.3649,0.4276,6.3226
+family,XGBoost,3,0.4844,0.3582,0.4216,7.0249
+family,XGBoost,4,0.4737,0.3628,0.4252,7.6344
+family,XGBoost,5,0.4765,0.3558,0.419,8.1849
+family,XGBoost,6,0.4929,0.3626,0.425,6.6293
+family,XGBoost,7,0.475,0.3647,0.4278,7.0937
+family,XGBoost,8,0.4836,0.3618,0.425,6.2556
+family,XGBoost,9,0.4713,0.3598,0.4237,6.0851
+family,XGBoost,10,0.4887,0.3644,0.4274,6.2549
+family,LightGBM,1,0.4848,0.4143,0.4389,3.865
+family,LightGBM,2,0.4756,0.4116,0.4367,4.243
+family,LightGBM,3,0.4758,0.4097,0.434,3.8426
+family,LightGBM,4,0.4724,0.4083,0.4334,3.9431
+family,LightGBM,5,0.4795,0.4111,0.4355,4.0965
+family,LightGBM,6,0.4832,0.4134,0.4378,5.0602
+family,LightGBM,7,0.478,0.4108,0.4349,4.1404
+family,LightGBM,8,0.4795,0.4095,0.4342,3.95
+family,LightGBM,9,0.4761,0.4117,0.4367,3.91
+family,LightGBM,10,0.4762,0.4125,0.4375,3.8499
+prediction,Decision Tree,1,0.9943,0.9911,0.9942,0.1782
+prediction,Decision Tree,2,0.9944,0.9914,0.9944,0.169
+prediction,Decision Tree,3,0.9952,0.9925,0.9951,0.1631
+prediction,Decision Tree,4,0.9943,0.9911,0.9942,0.1559
+prediction,Decision Tree,5,0.9938,0.9903,0.9937,0.178
+prediction,Decision Tree,6,0.9945,0.9914,0.9944,0.1909
+prediction,Decision Tree,7,0.9946,0.9915,0.9945,0.181
+prediction,Decision Tree,8,0.9947,0.9916,0.9946,0.1614
+prediction,Decision Tree,9,0.9947,0.9917,0.9946,0.1713
+prediction,Decision Tree,10,0.9948,0.9917,0.9946,0.1515
+prediction,Random Forest,1,0.9945,0.9914,0.9944,2.149
+prediction,Random Forest,2,0.9946,0.9917,0.9946,2.1914
+prediction,Random Forest,3,0.9953,0.9928,0.9953,2.1878
+prediction,Random Forest,4,0.9948,0.9919,0.9948,2.217
+prediction,Random Forest,5,0.9949,0.9921,0.9949,2.171
+prediction,Random Forest,6,0.9945,0.9915,0.9945,2.3116
+prediction,Random Forest,7,0.9939,0.9906,0.9939,2.2039
+prediction,Random Forest,8,0.9947,0.9917,0.9946,2.2063
+prediction,Random Forest,9,0.9952,0.9925,0.9951,2.2589
+prediction,Random Forest,10,0.9953,0.9928,0.9953,2.2117
+prediction,XGBoost,1,0.9949,0.992,0.9948,1.1742
+prediction,XGBoost,2,0.9957,0.9932,0.9956,1.1145
+prediction,XGBoost,3,0.9956,0.993,0.9955,1.2626
+prediction,XGBoost,4,0.9946,0.9915,0.9945,1.1759
+prediction,XGBoost,5,0.9949,0.992,0.9948,1.1636
+prediction,XGBoost,6,0.9951,0.9923,0.995,1.531
+prediction,XGBoost,7,0.9946,0.9915,0.9945,1.3287
+prediction,XGBoost,8,0.9954,0.9928,0.9953,1.1279
+prediction,XGBoost,9,0.9951,0.9923,0.995,1.1482
+prediction,XGBoost,10,0.9953,0.9927,0.9953,1.1213
+prediction,LightGBM,1,0.9949,0.992,0.9948,1.8577
+prediction,LightGBM,2,0.9957,0.9932,0.9956,1.82
+prediction,LightGBM,3,0.9958,0.9934,0.9957,1.925
+prediction,LightGBM,4,0.9952,0.9925,0.9951,1.8461
+prediction,LightGBM,5,0.9954,0.9928,0.9953,1.8713
+prediction,LightGBM,6,0.9955,0.9929,0.9954,1.8995
+prediction,LightGBM,7,0.9953,0.9926,0.9952,1.7916
+prediction,LightGBM,8,0.9954,0.9928,0.9953,1.8693
+prediction,LightGBM,9,0.9959,0.9936,0.9958,2.1904
+prediction,LightGBM,10,0.9958,0.9934,0.9957,3.1548

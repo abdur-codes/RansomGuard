@@ -1,0 +1,20 @@
+Artifact,Test,Expected,Outcome,Exception,Plaintext released,As expected
+model_family.joblib,control: untampered,accept,accepted,,True,True
+model_family.joblib,bit flip in ciphertext,reject,rejected,InvalidTag,False,True
+model_family.joblib,bit flip in tag,reject,rejected,InvalidTag,False,True
+model_family.joblib,bit flip in salt,reject,rejected,InvalidTag,False,True
+model_family.joblib,bit flip in nonce,reject,rejected,InvalidTag,False,True
+model_family.joblib,truncation: last byte removed,reject,rejected,InvalidTag,False,True
+model_family.joblib,truncation: cut to half,reject,rejected,InvalidTag,False,True
+model_family.joblib,wrong passphrase,reject,rejected,InvalidTag,False,True
+model_family.joblib,artifact swap (name bound as AAD),reject,rejected,InvalidTag,False,True
+dataset.csv,control: untampered,accept,accepted,,True,True
+dataset.csv,bit flip in ciphertext,reject,rejected,InvalidTag,False,True
+dataset.csv,bit flip in tag,reject,rejected,InvalidTag,False,True
+dataset.csv,bit flip in salt,reject,rejected,InvalidTag,False,True
+dataset.csv,bit flip in nonce,reject,rejected,InvalidTag,False,True
+dataset.csv,truncation: last byte removed,reject,rejected,InvalidTag,False,True
+dataset.csv,truncation: cut to half,reject,rejected,InvalidTag,False,True
+dataset.csv,wrong passphrase,reject,rejected,InvalidTag,False,True
+dataset.csv,artifact swap (name bound as AAD),reject,rejected,InvalidTag,False,True
+dataset.csv,"one label changed (SS->A), re-encrypted with valid key; checked against manifest hash",reject (by manifest),GCM accepted; manifest mismatch,SHA-256 mismatch,True,True

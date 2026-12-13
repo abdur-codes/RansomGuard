@@ -1,0 +1,5 @@
+Model,Weighting,Val macro-F1,Test macro-F1,MCC,Accuracy,Weighted-F1,Macro FPR,CV macro-F1 mean,CV macro-F1 SD,Train time (s),"Predict ms/1,000 rows"
+Decision Tree,balanced,0.9935,0.9939,0.9905,0.9939,0.9939,0.0032,0.9945,0.0004,0.1642,0.1355
+Random Forest,balanced,0.994,0.9943,0.9913,0.9944,0.9944,0.0027,0.9948,0.0004,2.1509,21.9864
+XGBoost,balanced,0.9948,0.9953,0.9927,0.9953,0.9953,0.0024,0.9951,0.0004,1.4686,10.8866
+LightGBM *,balanced,0.9954,0.995,0.9922,0.9949,0.9949,0.0025,0.9955,0.0003,2.1493,61.4358

@@ -1,0 +1,21 @@
+Model,Hyperparameter,Values searched,Candidates drawn
+Decision Tree,max_depth,"[4, 6, 8, 10, 12, 16, 20, None]",40
+Decision Tree,min_samples_leaf,"[1, 2, 4, 8, 16, 32]",40
+Decision Tree,criterion,"['gini', 'entropy']",40
+Random Forest,n_estimators,"[100, 200, 300]",12
+Random Forest,max_depth,"[8, 12, 16, 24, None]",12
+Random Forest,min_samples_leaf,"[1, 2, 4, 8]",12
+Random Forest,max_features,"['sqrt', 'log2', 0.5, 0.75]",12
+XGBoost,learning_rate,"[0.05, 0.1, 0.2, 0.3]",24
+XGBoost,max_depth,"[3, 4, 6, 8]",24
+XGBoost,subsample,"[0.7, 0.85, 1.0]",24
+XGBoost,colsample_bytree,"[0.6, 0.8, 1.0]",24
+XGBoost,min_child_weight,"[0.5, 1, 3]",24
+XGBoost,reg_lambda,"[0.5, 1, 2, 5]",24
+LightGBM,learning_rate,"[0.03, 0.05, 0.1, 0.2]",24
+LightGBM,num_leaves,"[15, 31, 63, 127]",24
+LightGBM,min_child_samples,"[5, 10, 20, 40]",24
+LightGBM,subsample,"[0.7, 0.85, 1.0]",24
+LightGBM,colsample_bytree,"[0.6, 0.8, 1.0]",24
+LightGBM,reg_lambda,"[0.0, 1.0, 5.0]",24
+"XGBoost, LightGBM",n_estimators (early stopping),"up to 400, patience 15",

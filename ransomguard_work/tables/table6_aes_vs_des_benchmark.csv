@@ -1,0 +1,8 @@
+Cipher,Library,Key (bits),Effective strength (bits),Block (bits),Authenticated,Encrypt (MiB/s),Decrypt (MiB/s),"Exhaustive search, expected years (arithmetic at 1e12 keys/s)"
+AES-256-GCM,cryptography,256,256,128,yes (AEAD tag),1811.6,1780.1,1.83e+57
+AES-128-GCM,cryptography,128,128,128,yes (AEAD tag),1809.5,1804.4,5.39e+18
+AES-256-CBC,cryptography,256,256,128,no (needs separate MAC),886.5,1201.2,1.83e+57
+3DES-CBC (3-key),cryptography,168,112,64,no (needs separate MAC),39.2,40.4,8.23e+13
+AES-256-CBC,PyCryptodome,256,256,128,no (needs separate MAC),833.6,897.2,1.83e+57
+3DES-CBC (3-key),PyCryptodome,168,112,64,no (needs separate MAC),12.8,13.0,8.23e+13
+DES-CBC,PyCryptodome,56,56,64,no (needs separate MAC),35.7,37.8,1.14e-03

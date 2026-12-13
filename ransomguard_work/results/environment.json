@@ -1,0 +1,20 @@
+{
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cpu": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "logical_cpus": 24,
+  "ram_gb": null,
+  "numpy": "2.5.2",
+  "pandas": "3.1.2",
+  "scipy": "1.18.1",
+  "scikit-learn": "1.9.1",
+  "xgboost": "3.4.1",
+  "lightgbm": "4.7.0",
+  "shap": "0.54.1",
+  "cryptography": "51.0.1",
+  "imbalanced-learn": "0.14.2",
+  "matplotlib": "3.11.2",
+  "joblib": "1.6.0",
+  "seed": 42,
+  "run_started": "2026-12-13T18:51:51"
+}

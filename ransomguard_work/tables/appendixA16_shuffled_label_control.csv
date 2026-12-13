@@ -1,0 +1,5 @@
+Task,Model,n_permutations,val_macro_f1,val_macro_f1_sd,val_mcc,val_mcc_sd,val_accuracy,val_accuracy_sd
+family,Decision Tree,10,0.0335,0.0029,-0.0007,0.0033,0.0345,0.0031
+family,LightGBM,10,0.0457,0.0019,0.0003,0.0023,0.0525,0.0024
+prediction,Decision Tree,10,0.3371,0.0471,0.0294,0.0709,0.3445,0.0494
+prediction,LightGBM,10,0.3351,0.0302,0.0099,0.0462,0.3394,0.0315

@@ -1,0 +1,6 @@
+Quantity,Value
+"Total encrypt + decrypt time, 8 files (s)",0.8618
+"Total recorded model-training time, all stages (s)",1120.7752
+Encrypt + decrypt as % of total recorded training time,0.0769
+Training time of the two selected models alone (s),7.0883
+Encrypt + decrypt as % of the two selected models' training time,12.1581

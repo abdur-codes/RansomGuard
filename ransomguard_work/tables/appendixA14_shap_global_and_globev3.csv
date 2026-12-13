@@ -1,0 +1,14 @@
+feature,mean_abs_shap_sum_over_classes,share,mean_abs_shap_for_Globev3_output_on_Globev3_rows
+Threats,7.3278,0.2229,1.3252
+Netflow_Bytes,4.722,0.1437,0.829
+SeddAddress,4.6047,0.1401,0.0003
+USD,3.908,0.1189,0.0004
+ExpAddress,3.234,0.0984,0.0008
+Clusters,2.2138,0.0674,1.2056
+Flag,1.9572,0.0595,0.0001
+Prediction,1.6741,0.0509,1.0275
+BTC,1.6043,0.0488,0.0007
+Protcol,0.749,0.0228,0.0001
+Port,0.4404,0.0134,0.0004
+IPaddress,0.2565,0.0078,0.0001
+Time,0.1775,0.0054,0.2957

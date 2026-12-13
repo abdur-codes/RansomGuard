@@ -1,0 +1,7 @@
+Item,Value
+"Total recorded model-fit time, all stages (s)",1120.7752021999331
+Of which hyperparameter search (s),841.8170127007179
+Of which cross-validation (s),177.23870039940812
+Of which ablations (s),95.28142969985493
+Of which SMOTENC experiment (s),6.438059399952181
+Shuffled-label control fits,"not timed, excluded"

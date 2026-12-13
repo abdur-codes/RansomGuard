@@ -1,0 +1,16 @@
+true,predicted,count,share_of_true_class,true_support
+SamSam,Razy,630,0.2136,2949
+WannaCry,Razy,503,0.2081,2417
+WannaCry,CryptXXX,451,0.1866,2417
+Locky,CryptXXX,440,0.117,3760
+Locky,Razy,364,0.0968,3760
+Locky,APT,338,0.0899,3760
+WannaCry,APT,281,0.1163,2417
+SamSam,Cryptohitman,271,0.0919,2949
+Locky,Flyper,271,0.0721,3760
+Locky,Cryptohitman,262,0.0697,3760
+JigSaw,Cryptohitman,261,0.1269,2057
+WannaCry,Cryptohitman,260,0.1076,2417
+Locky,TowerWeb,257,0.0684,3760
+SamSam,TowerWeb,247,0.0838,2949
+DMALocker,Razy,244,0.1432,1704

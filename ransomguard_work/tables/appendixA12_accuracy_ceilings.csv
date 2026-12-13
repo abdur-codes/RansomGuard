@@ -1,0 +1,13 @@
+Task,Feature set,In-sample accuracy ceiling,Min unavoidable errors
+family,Full feature set,0.460196,80454
+family,Without label-related column (Prediction | Family),0.450447,81907
+family,Without BTC + USD,0.455728,81120
+family,Without Threats,0.35901,95535
+family,Without BTC + USD + Threats,0.348014,97174
+family,"Strict: none of label column, BTC, USD, Threats",0.335333,99064
+prediction,Full feature set,0.99737,392
+prediction,Without label-related column (Prediction | Family),0.987621,1845
+prediction,Without BTC + USD,0.996739,486
+prediction,Without Threats,0.993297,999
+prediction,Without BTC + USD + Threats,0.991962,1198
+prediction,"Strict: none of label column, BTC, USD, Threats",0.980207,2950
